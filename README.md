@@ -7,8 +7,8 @@ Membandingkan LDA (gensim) dan BERTopic pada dataset berita BBC, secara kuantita
 ## Dataset
 
 - **Berkas:** `data/bbc_text_cls.csv` (2.225 artikel berita BBC, 5 kategori: business, entertainment, politics, sport, tech).
-- **Sumber:** Kaggle: (tempel tautan halaman dataset di sini).
-- **Ukuran:** sekitar 4,8 MB (di bawah batas 25 MB, jadi ikut diunggah).
+- **Sumber:** Kaggle: https://www.kaggle.com/datasets/jacopoferretti/bbc-articles-dataset.
+- **Ukuran:** sekitar 4,8 MB.
 
 ## Isi repositori
 
@@ -16,7 +16,6 @@ Membandingkan LDA (gensim) dan BERTopic pada dataset berita BBC, secara kuantita
 |---|---|
 | `25917042_Ananda_Ramadhani_TopicModeling.ipynb` | Notebook (dengan output tersimpan) |
 | `data/bbc_text_cls.csv` | Dataset |
-| `requirements.txt` | Daftar pustaka |
 
 ## Cara menjalankan
 
